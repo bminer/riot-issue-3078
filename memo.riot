@@ -1,0 +1,15 @@
+<memo>
+  <memo-child count={props.count} />
+
+  <script>
+    import MemoChild from './memo-child.riot'
+
+    export default {
+      components: { MemoChild },
+      // re-render only when the count changes
+      shouldUpdate(newProps, props) {
+        return newProps.count !== props.count
+      },
+    }
+  </script>
+</memo>

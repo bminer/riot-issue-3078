@@ -4,11 +4,11 @@
     "start": "parcel index.html"
   },
   "dependencies": {
-    "@riotjs/hot-reload": "^10.0.0",
-    "riot": "^10.1.6"
+    "@riotjs/hot-reload": "^10.0.1",
+    "riot": "^10.1.7"
   },
   "devDependencies": {
-    "@riotjs/compiler": "^10.0.4",
+    "@riotjs/compiler": "^10.0.5",
     "@riotjs/parcel-transformer-riot": "^10.0.0",
     "parcel": "^2.15.4"
   }

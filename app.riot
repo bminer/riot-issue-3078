@@ -1,20 +1,25 @@
 <app>
-  <button onclick={toggle}>toggle child</button>
   <button onclick={increment}>increment</button>
+  <button onclick={showLateChild}>show late-child</button>
 
-  <child if={state.visible} count={state.count} />
+  <child count={state.count} />
+  <child count={state.count} />
+  <memo count={state.count} />
+  <late-child if={state.showLateChild} count={state.count} />
 
   <script>
     import Child from './child.riot'
+    import Memo from './memo.riot'
+    import LateChild from './late-child.riot'
 
     export default {
-      components: { Child },
-      state: { visible: true, count: 0 },
-      toggle() {
-        this.update({ visible: !this.state.visible })
-      },
+      components: { Child, Memo, LateChild },
+      state: { count: 0, showLateChild: false },
       increment() {
         this.update({ count: this.state.count + 1 })
+      },
+      showLateChild() {
+        this.update({ showLateChild: true })
       },
     }
   </script>
